@@ -1,0 +1,131 @@
+/* ==========================================================================
+   Task 5 - SkillForge Palette: Midnight Slate & Electric Cyan
+   ========================================================================== */
+:root {
+    --bg-slate: #0f172a;           /* Deep Midnight Slate Base */
+    --bg-card: #1e293b;            /* Dark Slate Panel/Card Surface */
+    --bg-light: #f8fafc;           /* Light Frost Page Background */
+    --cyan-neon: #06b6d4;          /* Electric Cyan Accent */
+    --indigo-glow: #6366f1;        /* Deep Indigo Accent */
+    --text-white: #ffffff;
+    --text-slate: #334155;
+    --text-muted: #94a3b8;
+    --brand-gradient: linear-gradient(135deg, #4f46e5 0%, #06b6d4 100%);
+    --card-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+}
+
+body {
+    background-color: var(--bg-light);
+    color: var(--text-slate);
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    min-height: 100vh;
+}
+
+/* Modern Dark Hero Sections */
+.hero-slate {
+    background-color: var(--bg-slate);
+    color: var(--text-white);
+    background-image: radial-gradient(circle at 100% 0%, rgba(6, 182, 212, 0.15) 0%, transparent 50%);
+}
+
+.text-gradient-cyan {
+    background: var(--brand-gradient);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: 800;
+}
+
+/* Glass & Card Containers */
+.card-slate {
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    box-shadow: var(--card-shadow);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-slate:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 15px 30px -5px rgba(0, 0, 0, 0.12);
+}
+
+/* Form Controls */
+.form-control, .form-select {
+    border: 1px solid #cbd5e1 !important;
+    border-radius: 8px !important;
+    padding: 0.7rem 1rem !important;
+    font-size: 0.95rem;
+}
+
+.form-control:focus, .form-select:focus {
+    border-color: var(--cyan-neon) !important;
+    box-shadow: 0 0 0 3px rgba(6, 182, 212, 0.2) !important;
+}
+
+.input-group-text-eye {
+    background-color: #ffffff !important;
+    border: 1px solid #cbd5e1 !important;
+    border-left: none !important;
+    color: var(--cyan-neon) !important;
+    cursor: pointer;
+}
+
+/* Buttons */
+.btn-cyan {
+    background: var(--brand-gradient);
+    color: #ffffff !important;
+    font-weight: 600;
+    border: none;
+    border-radius: 8px;
+    padding: 0.65rem 1.25rem;
+    transition: all 0.2s ease;
+}
+
+.btn-cyan:hover {
+    opacity: 0.92;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 15px rgba(6, 182, 212, 0.35);
+}
+
+/* Split-Screen Authentication */
+.split-left {
+    background: var(--bg-slate);
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 3.5rem;
+}
+
+.split-right {
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 3.5rem;
+}
+
+/* OTP Code Inputs */
+.otp-input {
+    width: 50px;
+    height: 55px;
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-align: center;
+    border-radius: 8px;
+    border: 2px solid #cbd5e1;
+}
+
+.otp-input:focus {
+    border-color: var(--cyan-neon);
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(6, 182, 212, 0.2);
+}
+
+/* Analytics Chart Cards */
+.chart-card {
+    background-color: #ffffff;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    padding: 1.5rem;
+}
