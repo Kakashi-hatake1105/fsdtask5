@@ -33,7 +33,7 @@ while ($cRow = mysqli_fetch_assoc($cRes)) {
     <link rel="stylesheet" href="css/task5_style.css?v=1.0">
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 </head>
-<body>
+<body class="d-flex flex-column min-vh-100">
 
     <nav class="navbar navbar-expand-lg navbar-dark bg-dark py-3 shadow-sm">
         <div class="container">

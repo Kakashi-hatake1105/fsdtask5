@@ -33,7 +33,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="css/task5_style.css?v=1.0">
 </head>
-<body class="bg-light">
+<body class="d-flex flex-column min-vh-100">
     <?php include('navbar.php'); ?>
     <div class="container py-5 d-flex justify-content-center">
         <div class="card card-slate p-4 w-100 shadow-sm" style="max-width: 550px;">

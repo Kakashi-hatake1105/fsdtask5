@@ -24,7 +24,7 @@ if (isset($_GET['delete_id'])) {
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="css/task5_style.css?v=1.0">
 </head>
-<body>
+<body class="d-flex flex-column min-vh-100">
     <?php include('navbar.php'); ?>
     <div class="container py-5">
         <h3 class="fw-bold mb-4">Received Contact Messages</h3>
